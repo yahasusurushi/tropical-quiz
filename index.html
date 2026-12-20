@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#176e62">
+<meta name="description" content="熱帯医学・寄生虫学の練習問題を一問ずつ反復学習する、個人用の学習アプリ。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="熱帯学クイズ">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>熱帯医学・寄生虫学 一問一答</title>
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <button class="brand" id="brand" aria-label="学習ホームへ">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M11 13.5c3.8-4.2 13.2-4.2 17 0v17c-4.4-3.1-12.6-3.1-17 0v-17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M20 11v17m-6-10.8 2.7 2.7 4.6-5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.7" cy="9.3" r="2.6" fill="currentColor"/></svg></span>
+      <span class="brand-text"><strong>熱帯医学・寄生虫学</strong><small>109回生 練習問題</small></span>
+    </button>
+    <button class="home-link" id="homeBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>学習ホーム</span></button>
+  </div>
+</header>
+<main id="app" class="app" aria-live="off"></main>
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">このアプリの利用にはJavaScriptが必要です。</p></noscript>
+<script src="data/questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
